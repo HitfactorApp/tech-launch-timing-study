@@ -1,0 +1,23 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Hitfactor Labs Study 007 pre-registration: Does it pay to be early on a new tech topic?",
+  "description": "Pre-registration of an observational study of YouTube tech videos. It asks how views change with the number of days between the day a new tech topic first spread on YouTube and a channel's first video on that topic. The plan fixes the topic rules, the onset check (done before this archive, result: fail, so the first bin is days 0-29), the topic kinds, the model, the thresholds and the verdict wordings before any view count was related to topic timing. Results will follow at https://hitfactorapp.com/labs/.",
+  "version": "007-v1-preregistration",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Heisig, Matt",
+      "affiliation": "Hitfactor (https://hitfactorapp.com)"
+    }
+  ],
+  "keywords": [
+    "YouTube",
+    "pre-registration",
+    "tech launches",
+    "first-mover timing",
+    "empirical study",
+    "Hitfactor Labs"
+  ]
+}
