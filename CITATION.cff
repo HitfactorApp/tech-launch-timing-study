@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this pre-registration, please cite it as below."
+title: "Hitfactor Labs Study 007 pre-registration: Does it pay to be early on a new tech topic?"
+authors:
+  - family-names: Heisig
+    given-names: Matt
+    affiliation: "Hitfactor"
+version: "007-v1-preregistration"
+license: CC-BY-4.0
+url: "https://github.com/HitfactorApp/tech-launch-timing-study"

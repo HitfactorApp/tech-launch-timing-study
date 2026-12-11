@@ -1,0 +1,433 @@
+topic_id	kind
+1 trebuchet	other
+12 bookworm	release
+120b	release
+180b	release
+270m	release
+2n array	other
+3.1 405b	release
+4 scratchcards	other
+4chan	security
+4o image	release
+8x7b	release
+a2a protocol	release
+a2ui	release
+ace-step	release
+ace-step 1.5	release
+agent 4	release
+agent2agent	release
+agents.md	release
+ai fiesta	release
+alert triaging	other
+alphaevolve	release
+analisis regresi	other
+analysis egg-xecutable	other
+analysis malhare.exe	other
+angular 18	release
+antigravity ai	release
+astro 2.0	release
+auto-gpt	release
+autogen	release
+autogpt	release
+autoresearch	release
+aws kiro	release
+aws security s3cret	other
+backrooms	other
+banana 2	release
+beautify	other
+bolt v2	release
+bolt.diy	release
+bolt.new	release
+bun 1.0	release
+ceres search	other
+chainlit	release
+chatgpt 4.5	release
+chatgpt 4o	release
+chatgpt 5.1	release
+chatgpt 5.2	release
+chatgpt 5.4	release
+chatgpt 5.5	release
+chatgpt image 1.5	release
+chatgpt images 2.0	release
+chatgpt o1	release
+chatgpt o3	release
+chatkit	release
+chatterbox tts	release
+checkmode	other
+cinema studio 2.5	release
+claude 2	release
+claude 2.1	release
+claude 3.5	release
+claude 3.7	release
+claude 4.5	release
+claude 4.6	release
+claude 4.7	release
+claude code 2.0	release
+claude code subagents	release
+claude cowork	release
+claude haiku 4.5	release
+claude mcp	release
+claude mythos	release
+claude opus 4.1	release
+claude opus 4.5	release
+claude opus 4.6	release
+claude skills 2.0	release
+claude sonnet 3.5	release
+claude sonnet 3.7	release
+claude sonnet 4	release
+claude sonnet 4.5	release
+claude sonnet 4.6	release
+clawdbot	release
+clawdbot moltbot	release
+clickmas	other
+cm5	release
+code fast 1	release
+codestral	release
+codex 5.3	release
+containers doordasher	other
+controlnet	release
+copilot+	release
+count 1	other
+crewai	release
+curl hoperation eggsploit	other
+cursor 1.0	release
+cursor 2.0	release
+cursor composer 2	release
+cve-2021-4034	security
+cve-2023-23397	security
+cve-2025-55182	security
+cve-2026-31431	security
+cyberlens	other
+dall 3	release
+dall-e 3	release
+deepagent	release
+deepseek v3	release
+deepseek-ocr	release
+deepseek-r1	release
+deepseek-v3	release
+deskriptif	other
+devc	other
+development kit adk	release
+diffusion 2.0	release
+diffusion 3	release
+diffusion 3.5	release
+dinov3	release
+dirty frag	security
+discovery scan-ta	other
+dlss 5	release
+elevenlabs v3	release
+elser ai	release
+embedding 2	release
+embeddinggemma	release
+emdash	release
+ernie-image	release
+etika profesi	other
+fabcon 2025	other
+firered	release
+flova	release
+flux 1.1	release
+flux 2 pro	release
+flux kontext	release
+flux.1	release
+flux.2	release
+follina	security
+forensics registry furensics	other
+framepack	release
+functiongemma	release
+gallivant	other
+gemini 1.5	release
+gemini 2	release
+gemini 2.5	release
+gemma 2	release
+gemma 2b	release
+gemma 3	release
+gemma 3n	release
+gemma 4	release
+gemma3	release
+gemma4	release
+gen-3	release
+gen-4	release
+genie 2	release
+genie 3	release
+genstore ai	release
+give seed fertilizer	other
+glm 4.5	release
+glm 4.6	release
+glm 4.7	release
+glm 5.1	release
+glm-4.5	release
+glm-4.6	release
+glm-4.7	release
+glm-5	release
+godot 4.6	release
+google bard	release
+google turboquant	release
+google veo 3	release
+google veo3	release
+gpt 4.1	release
+gpt 4o	release
+gpt 5.1	release
+gpt 5.2	release
+gpt 5.4	release
+gpt 5.5	release
+gpt o1	release
+gpt-4.1	release
+gpt-4o	release
+gpt-5.1	release
+gpt-5.2	release
+gpt-5.4	release
+gpt-engineer	release
+gpt-image-1	release
+gpt-o1	release
+gpt-oss	release
+gpt-oss-20b	release
+gpt4	release
+gpt4all	release
+gpt4o	release
+granite 4.1	release
+graphify	release
+grok 2	release
+grok 3	release
+grok 4	release
+grok 4.1	release
+grok-1	release
+grok-3	release
+grpo	other
+hailuo 02	release
+hailuo 2	release
+hailuo 2.3	release
+haiper	release
+happy horse 1.0	release
+happyhorse	release
+heartmula	release
+hedra	release
+hidream	release
+higgsfield sora 2	release
+higgsfield soul 2.0	release
+higgsfield wan 2.5	release
+historian hysteria	other
+hogwarts legacy	other
+huggingchat	release
+hunyuan	release
+hyperframes	release
+ideogram	release
+imagen 4	release
+imagineart	release
+infinitetalk	release
+ios 16	release
+ios 17	release
+ios 26	release
+jammy	release
+janus-pro	release
+jdk 23	release
+jdk 25	release
+jdk 26	release
+k2 thinking	release
+k2.5	release
+k2.6	release
+keep multiplying	other
+kimi 2.5	release
+kimi 2.6	release
+kimi k2	release
+kimi-k2	release
+kiro ai	release
+kling 2.0	release
+kling 2.1	release
+kling 2.5	release
+kling 2.6	release
+kling 3	release
+kling 3.0	release
+kling o1	release
+kokoro	release
+kombai	release
+komputasi	other
+krea	release
+langextract	release
+langgraph	release
+lapsus	security
+large 2	release
+lightlytrain	release
+linux mint 22.2	release
+liveportrait	release
+llama 2	release
+llama 3.3	release
+llama-3	release
+llama2	release
+llama3	release
+llama3.2	release
+llamafile	release
+lovable 2.0	release
+ltx 2.3	release
+ltx-2.3	release
+ltx2.3	release
+lumiere	release
+lyria 3	release
+m2.1	release
+m2.5	release
+m2.7	release
+mac mini m4	release
+majorana 1	release
+manus	release
+maxclaw	release
+mcps	other
+memgpt	release
+mempalace	release
+mercury 2	release
+merry xssmas	other
+midjourney 5.2	release
+midjourney v5	release
+midjourney v7	release
+mimo v2	release
+minigpt-4	release
+minimax m2	release
+mistral	release
+mistral small 3	release
+mixboard	release
+moltbook	release
+mpt-7b	release
+mull	other
+multica	release
+multitalk	release
+musicgen	release
+nano-banana	release
+nanobanana	release
+nemoclaw	release
+nemotron 3	release
+net aspire	release
+next.js 13	release
+nextjs 13	release
+nlweb	release
+number of trapezoids	other
+o1 model	release
+o1 preview	release
+o1 pro	release
+o1-mini	release
+o1-preview	release
+o4 mini	release
+o4-mini	release
+old saint	other
+omlx	release
+omnihuman-1	release
+omnivoice	release
+only 1s	other
+openai chatgpt	release
+openai o3	release
+openai sora	release
+openai whisper	release
+opus 4	release
+opus 4.7	release
+orpheus tts	release
+oss 20b	release
+palworld	other
+partyrock	release
+personaplex	release
+phi-3	release
+phi-4	release
+phishing phishmas	other
+picoclaw	release
+pika 1.5	release
+pixtral	release
+pomelli	release
+privategpt	release
+project glasswing	release
+pydanticai	release
+pyscript	release
+pythonforbeginners	other
+qlora	release
+qoder	release
+qwen 3	release
+qwen 3.5	release
+qwen 3.6	release
+qwen-image	release
+qwen3	release
+qwen3-tts	release
+qwq	release
+r1 explained	other
+r1 locally	other
+r1 model	other
+r1 vs chatgpt	other
+ralph wiggum	other
+red-nosed	other
+regresshion	security
+reve	release
+roo	release
+rucksack	other
+runway aleph	release
+s2v	release
+s3 vectors	release
+sam 2	release
+sam 3d	release
+sam3	release
+scail	release
+sd3	release
+sdxl	release
+searchgpt	release
+seedance	release
+seedance 1.5	release
+seedance 2	release
+seedance 2.0	release
+seedream 4	release
+seedream 4.0	release
+seedream 4.5	release
+seedream 5.0	release
+segment anything 2	release
+sentient	other
+sesame ai	release
+silksong	other
+sima 2	release
+skyreels	release
+smolagents	release
+sora2	release
+sparkrizz	release
+spring4shell	security
+stablelm	release
+suno 5.5	release
+terafab	other
+toolify.ai	other
+topologi	other
+trae ai	release
+tri4c	other
+turix	release
+ubuntu 23.04	release
+ubuntu 24.10	release
+udio ai	release
+ultraplan	release
+unas	release
+v4 flash	release
+v4 pro	release
+veo 2	release
+veo3.1	release
+vibevoice	release
+vicuna	release
+vidu ai	release
+vidu q2	release
+viggle	release
+wacv 2026	other
+wan 2.1	release
+wan 2.2	release
+wan 2.6	release
+wan 2.7	release
+wan2.1	release
+wan2.2	release
+whisk	release
+windsurf	release
+wordpress 6.5	release
+wordpress 6.9	release
+wwdc24	other
+wwdc25	other
+xcode 26	release
+xcode 26.3	release
+yolo-nas	release
+yolo11	release
+yolo26	release
+yolov10	release
+yolov11	release
+yolov12	release
+yolov8	release
+yolov9	release
+youware	release
+z-image	release
+z-image-turbo	release
+zephyr 7b	release
+zeroclaw	release
+zonos	release
