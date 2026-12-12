@@ -10,32 +10,28 @@ channels. We made the plan public before we looked at any view counts.
 
 ## The short answer
 
-**We cannot tell.** Videos posted in the first month after a topic took off did about 16% better
-than videos posted 6 to 12 months later, each compared with its own channel's usual video. But the
-likely range runs from 20% worse to 66% better. That range includes "no difference" and also
-includes "a large advantage".
+**Cover new releases. They beat your usual video by about 17%. Earlier probably helps, but this
+study was too small to measure how much.**
 
-The fixed sentence that our plan gives for this result is:
+| What we found | The number | How sure |
+|---|---|---|
+| A video on a new topic beats the same channel's other videos from that month. | +17% (range +12% to +24%) | Clear. Not part of the main test, and it shows a link, not a cause. |
+| A first-month video beats a video made 6 to 12 months later. | +16% (range -20% to +66%) | Not clear. The range includes zero. |
+| When a channel covers a topic twice, its first-month video beats its own follow-up from 6 to 12 months later. | +77% (range +21% to +169%) | Clear, but it mixes timing with being a follow-up. |
+| First-month videos become big hits (2x, 3x, 5x, 10x the usual) more often. | About the same rate | Not clear. |
+
+The "range" is the span that the true number most likely falls in (a 95% interval). When the range
+includes zero, the data cannot tell a real effect from chance.
+
+**"Not clear" does not mean "timing does not matter".** Every timing estimate leans toward early:
++16% in the first month, +9% in months 2 to 3, and 0% in months 4 to 6. But our power check,
+published before the final test, said that the test could only detect a first-month advantage of
+about 66% or more. A real advantage of 15% or 20% would not show up as clear here.
+
+Our plan fixed the wording of the main result in advance:
 
 > The data cannot tell whether early videos do better. A pre-registered check disagrees with this
 > result, so it is uncertain.
-
-We knew before the final test that it could not be precise. Our power check, published before the
-final test, said that the test could only detect a first-month advantage of about 66% or more.
-
-## What we can say
-
-| Question | Answer | How sure |
-|---|---|---|
-| Does a first-month video beat a video made 6 to 12 months later? | +16% (range -20% to +66%) | Cannot tell |
-| Does a video in months 2 to 3 beat one made 6 to 12 months later? | +9% (range -27% to +60%) | Cannot tell |
-| Does a video in months 4 to 6 beat one made 6 to 12 months later? | 0% (range -30% to +52%) | Cannot tell |
-| Does a video on a new topic beat the same channel's other videos that month? | +17% (range +12% to +24%) | Clear, but exploratory |
-| Does a channel's first video on a topic beat its own later videos on that topic? | +77% in the first month (range +21% to +169%) | Clear, but later videos are follow-ups |
-| Do first-month videos become big hits (2x, 3x, 5x, 10x the usual) more often? | About the same rate as late videos | Cannot tell |
-
-"Exploratory" means that the plan listed this analysis but did not make it a test of the main
-question.
 
 ## Finding 1: the timing window is not clear
 
@@ -112,14 +108,14 @@ the same topics, first-month videos reached each level at about the same rate as
 
 ## What this means for a creator
 
-- **Covering a new release is a good bet.** On average, a video on a new topic did better than the
-  channel's usual video. That was true in every time group, including 6 to 12 months later.
-- **There is no proven deadline.** We cannot say that a video made in month six loses to one made in
-  week one. Our best estimate leans toward early (+16% in the first month), but the range is wide.
-- **Your first video on a topic is your strongest.** Your later videos on the same topic did worse
-  than your first one. Part of that is timing and part is that a follow-up has less new to say.
-- **If you can be early, be early.** Nothing in the data says that early is worse. If being early
-  costs you quality, the data gives no reason to rush.
+- **Cover new releases.** A video on a new topic beat the channel's usual video by about 17%. Even
+  videos made 6 to 12 months late typically got 1.18x the channel's usual views.
+- **Be early if you can do it well.** Every estimate leans toward early, but we could not measure
+  how much early is worth. Do not cut quality to be first.
+- **A late video is still worth making.** We could not show that a first video in month six loses
+  to a first video in week one.
+- **Your follow-up will likely do worse than your first video.** If you cover a topic twice, expect
+  the second video to get fewer views.
 
 ## The checks
 

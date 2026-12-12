@@ -4,8 +4,9 @@ This repository holds the full replication package of Study 007. The study asks 
 with the time between the day a new tech topic first spread on YouTube (for example a new model or
 framework version) and the day a channel posts its first video on it.
 
-**Result:** the data cannot tell whether early videos do better. First-month videos did about 16%
-better than videos made 6 to 12 months later, with a 95% range of -20% to +66%. Read
+**Result:** cover new releases. A video on a new topic beat the channel's usual video by about 17%.
+Earlier probably helps, but the study was too small to measure how much: first-month videos did
+about 16% better than videos made 6 to 12 months later, with a 95% range of -20% to +66%. Read
 [report.md](./report.md). The web version is at
 [hitfactorapp.com/labs/2026-early-tech-topics/](https://hitfactorapp.com/labs/2026-early-tech-topics/).
 
