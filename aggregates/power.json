@@ -1,0 +1,15 @@
+{
+  "onset_gate": "fail",
+  "channels_exploration": 2601,
+  "channels_holdout": 1163,
+  "projected_halfwidth_log": 0.3546625110508767,
+  "projected_halfwidth_log_by_bin": {
+    "0-29": 0.3546625110508767,
+    "30-89": 0.3691365485326055,
+    "90-179": 0.35983964485591924
+  },
+  "limit_log": 0.1823215567939546,
+  "go": false,
+  "mde_percent": 0.6602311633247115,
+  "note": "If go is false, the report states before the holdout read that the study cannot separate 'no meaningful advantage' from 'inconclusive'."
+}
