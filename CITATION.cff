@@ -1,10 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this pre-registration, please cite it as below."
-title: "Hitfactor Labs Study 007 pre-registration: Does it pay to be early on a new tech topic?"
+message: "If you use this replication package or cite this study, please use the metadata below."
+type: dataset
+title: "Hitfactor Labs Study 007: Does it pay to be early on a new tech topic? (Replication Package)"
 authors:
   - family-names: Heisig
     given-names: Matt
     affiliation: "Hitfactor"
-version: "007-v1-preregistration"
+version: "007-v1.0"
+date-released: "2026-12-12"
+doi: "10.5281/zenodo.25109534"
 license: CC-BY-4.0
-url: "https://github.com/HitfactorApp/tech-launch-timing-study"
+url: "https://hitfactorapp.com/labs/2026-early-tech-topics/"
+repository-code: "https://github.com/HitfactorApp/tech-launch-timing-study"
+keywords:
+  - youtube
+  - youtube-analytics
+  - data-science
+  - open-science
+  - open-data
+  - pre-registration
+  - hitfactor-labs

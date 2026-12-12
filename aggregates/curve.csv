@@ -1,0 +1,46 @@
+analysis,bin,percent_vs_180_364,ci_low_percent,ci_high_percent,p,class,verdict,rows
+headline (holdout),0-29,15.81,-20.38,66.4,0.456,unclear,inconclusive,3945
+headline (holdout),30-89,8.88,-27.4,59.95,0.699,unclear,inconclusive,3945
+headline (holdout),90-179,-0.11,-30.01,51.95,0.869,unclear,inconclusive,3945
+exploration channels,0-29,27.3,0.94,62.2,0.042,better,window found,3945
+exploration channels,30-89,12.73,-10.88,46.0,0.32,unclear,window found,3945
+exploration channels,90-179,-1.01,-21.95,26.29,0.973,unclear,window found,3945
+winsorized,0-29,15.65,-19.31,66.78,0.436,unclear,inconclusive,3945
+winsorized,30-89,10.07,-26.31,60.72,0.654,unclear,inconclusive,3945
+winsorized,90-179,0.18,-28.63,52.47,0.857,unclear,inconclusive,3945
+fork: onset-defining videos removed,0-29,9.1,-26.44,62.48,0.662,unclear,inconclusive,3593
+fork: onset-defining videos removed,30-89,6.83,-29.21,58.82,0.783,unclear,inconclusive,3593
+fork: onset-defining videos removed,90-179,-1.66,-31.86,52.89,0.957,unclear,inconclusive,3593
+fork: equal weight per topic,0-29,14.81,-24.29,70.6,0.505,unclear,inconclusive,3945
+fork: equal weight per topic,30-89,5.16,-31.49,58.04,0.801,unclear,inconclusive,3945
+fork: equal weight per topic,90-179,-6.83,-35.81,49.0,0.937,unclear,inconclusive,3945
+fork: every video-topic pair,0-29,11.83,-20.66,56.91,0.51,unclear,inconclusive,4179
+fork: every video-topic pair,30-89,6.26,-26.35,52.27,0.762,unclear,inconclusive,4179
+fork: every video-topic pair,90-179,-2.6,-30.13,42.42,0.974,unclear,inconclusive,4179
+fork: launches 2022 to 2025,0-29,17.46,-20.79,73.18,0.406,unclear,inconclusive,3269
+fork: launches 2022 to 2025,30-89,9.18,-26.22,59.94,0.715,unclear,inconclusive,3269
+fork: launches 2022 to 2025,90-179,3.31,-28.93,60.42,0.759,unclear,inconclusive,3269
+fork: topics with a reference-bin video,0-29,3.01,-39.77,63.09,0.934,unclear,inconclusive,1725
+fork: topics with a reference-bin video,30-89,-9.98,-50.99,57.15,0.697,unclear,inconclusive,1725
+fork: topics with a reference-bin video,90-179,1.93,-38.32,81.46,0.872,unclear,inconclusive,1725
+fork: every video at least 365 days old,0-29,23.17,-31.03,99.48,0.486,unclear,inconclusive,2170
+fork: every video at least 365 days old,30-89,5.89,-42.25,75.41,0.943,unclear,inconclusive,2170
+fork: every video at least 365 days old,90-179,15.7,-31.48,99.48,0.534,unclear,inconclusive,2170
+fork: vendor channel videos removed,0-29,14.3,-23.17,67.16,0.486,unclear,inconclusive,3925
+fork: vendor channel videos removed,30-89,8.04,-28.84,60.9,0.751,unclear,inconclusive,3925
+fork: vendor channel videos removed,90-179,-0.62,-31.03,50.9,0.939,unclear,inconclusive,3925
+fork: spread rule 5 channels in 30 days,0-29,25.56,-7.34,75.05,0.15,unclear,inconclusive,5388
+fork: spread rule 5 channels in 30 days,30-89,12.95,-17.27,62.47,0.364,unclear,inconclusive,5388
+fork: spread rule 5 channels in 30 days,90-179,5.5,-18.71,53.68,0.495,unclear,inconclusive,5388
+fork: product and software releases only,0-29,12.25,-24.7,66.6,0.573,unclear,inconclusive,3678
+fork: product and software releases only,30-89,4.91,-30.95,56.31,0.864,unclear,inconclusive,3678
+fork: product and software releases only,90-179,-2.42,-32.64,44.73,0.981,unclear,inconclusive,3678
+fork: same channel and same topic,0-29,77.24,20.95,169.47,0.003,better,window found,6594
+fork: same channel and same topic,30-89,31.29,-9.81,92.51,0.165,unclear,window found,6594
+fork: same channel and same topic,90-179,21.54,-21.0,73.13,0.332,unclear,window found,6594
+fork: baseline from earlier uploads only,0-29,8.48,-24.12,64.26,0.632,unclear,inconclusive,3641
+fork: baseline from earlier uploads only,30-89,0.93,-33.2,52.79,0.977,unclear,inconclusive,3641
+fork: baseline from earlier uploads only,90-179,-0.14,-30.69,59.23,0.858,unclear,inconclusive,3641
+fork: without the 10 channels with the most topic videos,0-29,4.07,-32.53,55.01,0.961,unclear,inconclusive,3450
+fork: without the 10 channels with the most topic videos,30-89,-1.98,-37.84,48.2,0.843,unclear,inconclusive,3450
+fork: without the 10 channels with the most topic videos,90-179,-7.44,-37.64,49.45,0.825,unclear,inconclusive,3450

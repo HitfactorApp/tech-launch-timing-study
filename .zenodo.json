@@ -1,9 +1,9 @@
 {
   "upload_type": "publication",
-  "publication_type": "preprint",
-  "title": "Hitfactor Labs Study 007 pre-registration: Does it pay to be early on a new tech topic?",
-  "description": "Pre-registration of an observational study of YouTube tech videos. It asks how views change with the number of days between the day a new tech topic first spread on YouTube and a channel's first video on that topic. The plan fixes the topic rules, the onset check (done before this archive, result: fail, so the first bin is days 0-29), the topic kinds, the model, the thresholds and the verdict wordings before any view count was related to topic timing. Results will follow at https://hitfactorapp.com/labs/.",
-  "version": "007-v1-preregistration",
+  "publication_type": "report",
+  "title": "Hitfactor Labs Study 007: Does it pay to be early on a new tech topic?",
+  "description": "Pre-registered observational study of 12,964 videos about 414 new tech topics (January 2022 to May 2026) on 3,764 YouTube tech channels. Each video's views are compared with its own channel's usual views, then across time groups after the topic first spread. Result: the data cannot tell whether early videos do better. First-month videos did about 16% better than videos made 6 to 12 months later (95% range -20% to +66%), and a pre-registered check disagrees. The package holds the plan, the locked code, every planned result, and de-identified row-level data. Pre-registration: https://doi.org/10.5281/zenodo.25109535. Web version: https://hitfactorapp.com/labs/2026-early-tech-topics/",
+  "version": "1.0.0",
   "access_right": "open",
   "license": "cc-by-4.0",
   "creators": [
@@ -12,12 +12,19 @@
       "affiliation": "Hitfactor (https://hitfactorapp.com)"
     }
   ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hitfactorapp.com/labs/2026-early-tech-topics/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
   "keywords": [
     "YouTube",
-    "pre-registration",
     "tech launches",
-    "first-mover timing",
-    "empirical study",
+    "content timing",
+    "pre-registration",
+    "open data",
     "Hitfactor Labs"
   ]
 }
