@@ -1,0 +1,16 @@
+study 007 freeze; views read at 2026-12-12 01:15:26.896977 UTC
+titles sha256 (locked): 9600776909a03a3dbb9701318ca054659187ac9d5ede54b25b29ede3772c1669
+titles: 3879238 rows
+views: 3624170 rows
+topic_ok: 715 rows
+all_pairs: 59886 rows
+analysis_pairs: 23608 rows
+analysis_rows_all: 21857 rows
+analysis_rows: 13067 rows
+analysis_rows_365: 7472 rows
+analysis_rows_s5: 17863 rows
+channel_videos: 539506 rows
+views sha256 (video_id TAB views TAB views_at): 4be823164a22bbbd0f486e050ec994428b102ec842bc7fbb27c3fea7e5032114
+frozen titles published by LAST_PUBLISH with no view row (dropped): 0
+analysis_rows video_id sha256: 3e5ed9f383226b95b24a756ef470182f6b63cc74eb2239aca9922f4b6c853085
+holdout rows: 3984 of 13067
