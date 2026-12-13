@@ -10,8 +10,8 @@ channels. We made the plan public before we looked at any view counts.
 
 ## The short answer
 
-**Cover new releases. They beat your usual video by about 17%. Earlier probably helps, but this
-study was too small to measure how much.**
+**Cover new releases. They beat your usual video by about 17%. Earlier probably helps, but late
+videos are too rare to measure how much.**
 
 | What we found | The number | How sure |
 |---|---|---|
