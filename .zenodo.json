@@ -3,7 +3,7 @@
   "publication_type": "report",
   "title": "Hitfactor Labs Study 007: Does it pay to be early on a new tech topic?",
   "description": "Pre-registered observational study of 12,964 videos about 414 new tech topics (January 2022 to May 2026) on 3,764 YouTube tech channels. Each video's views are compared with its own channel's usual views, then across time groups after the topic first spread. Result: a video on a new topic beat the channel's usual video by about 17%. On timing, the data cannot tell whether early videos do better. First-month videos did about 16% better than videos made 6 to 12 months later (95% range -20% to +66%), and a pre-registered check disagrees. The package holds the plan, the locked code, every planned result, and de-identified row-level data. Pre-registration: https://doi.org/10.5281/zenodo.25109535. Web version: https://hitfactorapp.com/labs/2026-early-tech-topics/",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "access_right": "open",
   "license": "cc-by-4.0",
   "creators": [

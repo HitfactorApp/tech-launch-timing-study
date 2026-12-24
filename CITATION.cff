@@ -6,8 +6,8 @@ authors:
   - family-names: Heisig
     given-names: Matt
     affiliation: "Hitfactor"
-version: "007-v1.0"
-date-released: "2026-12-12"
+version: "007-v1.0.1"
+date-released: "2026-12-24"
 doi: "10.5281/zenodo.25109534"
 license: CC-BY-4.0
 url: "https://hitfactorapp.com/labs/2026-early-tech-topics/"
